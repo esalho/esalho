@@ -16,6 +16,9 @@ I'm a Computer Science student with a minor in education, and I teach Informatio
 ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
 ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
 ![Homebrew](https://img.shields.io/badge/homebrew-%23FBB040.svg?style=for-the-badge&logo=homebrew&logoColor=black)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-%23000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
+![Phpstorm](https://img.shields.io/badge/phpstorm-%23000000.svg?style=for-the-badge&logo=phpstorm&logoColor=white)
+
 
 ### What I do
 - **Teaching**: web design, development and programming.
